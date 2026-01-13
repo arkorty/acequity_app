@@ -1,0 +1,12 @@
+# This file should be created as local.properties (not committed to git)
+# Copy this file to local.properties and adjust paths for your system
+
+# macOS Apple Silicon paths (typical)
+sdk.dir=/Users/YOUR_USERNAME/Library/Android/sdk
+
+# Alternative: Use environment variable (recommended)
+# sdk.dir=${ANDROID_HOME}
+
+# Note: The sdk.dir path should point to your Android SDK installation
+# You can find this in Android Studio:
+# Android Studio > Settings > Languages & Frameworks > Android SDK > Android SDK Location
