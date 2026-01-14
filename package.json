@@ -1,6 +1,7 @@
 {
   "name": "acequity",
-  "version": "0.0.2",
+  "version": "0.0.3",
+  "description": "Mobile WebView wrapper for the ACE Stock Market Aggregator",
   "private": true,
   "scripts": {
     "android": "react-native run-android",

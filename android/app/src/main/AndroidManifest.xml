@@ -6,13 +6,11 @@
     <!-- Network State (Optional - to check connectivity) -->
     <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
     
-    <!-- Storage Permissions (For future video downloading) -->
+    <!-- Storage permissions (for future media, caching, or file access features). Only add platform-specific
+         media permissions (such as `READ_MEDIA_VIDEO`) if/when media download or playback features are implemented. -->
     <uses-permission android:name="android.permission.READ_EXTERNAL_STORAGE" />
     <uses-permission android:name="android.permission.WRITE_EXTERNAL_STORAGE" 
         android:maxSdkVersion="28" />
-    
-    <!-- For Android 10+ scoped storage -->
-    <uses-permission android:name="android.permission.READ_MEDIA_VIDEO" />
 
     <application
         android:name=".MainApplication"
